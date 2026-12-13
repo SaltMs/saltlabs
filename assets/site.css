@@ -1,5 +1,5 @@
-@font-face{font-family:'Baloo';src:url('/assets/Baloo2-ExtraBold.ttf');font-weight:800}
-@font-face{font-family:'Baloo';src:url('/assets/Baloo2-SemiBold.ttf');font-weight:600}
+@font-face{font-family:'Baloo';src:url('Baloo2-ExtraBold.ttf');font-weight:800}
+@font-face{font-family:'Baloo';src:url('Baloo2-SemiBold.ttf');font-weight:600}
 :root{--bg:#0d1318;--panel:#141b22;--panel2:#18212a;--line:#24303b;--cream:#f9f7ef;--soft:#a9b0b6;--dim:#6f7a84;--gold:#e9c46a}
 *{box-sizing:border-box}
 html{background:var(--bg);scroll-behavior:smooth}
