@@ -46,5 +46,5 @@ h2{font-weight:750;font-size:21px;letter-spacing:-.2px;margin:1.7em 0 .5em}
 hr.split{border:none;border-top:1px solid var(--line);margin:44px 0}
 footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--dim);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a{color:var(--soft)}
-@media(max-width:600px){.game{flex-direction:column;text-align:center}.links{justify-content:center}h1{font-size:30px}nav a{margin-left:12px;font-size:14px}header.top .logo img{height:34px}}
+@media(max-width:600px){nav a.wide{display:none}.game{flex-direction:column;text-align:center}.links{justify-content:center}h1{font-size:30px}nav a{margin-left:12px;font-size:14px}header.top .logo img{height:34px}}
 @media(prefers-reduced-motion:reduce){.hero .mark img,.tag,.scroll{animation:none;opacity:1}}
