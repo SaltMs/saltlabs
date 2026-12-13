@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>You are invited · Brick &amp; Bloom</title><meta name="description" content="A friend invited you to Brick &amp; Bloom, a cozy match-3 city builder.">
+<meta name="theme-color" content="#0d1318">
+<link rel="icon" href="/saltlabs/assets/favicon.png"><link rel="stylesheet" href="/saltlabs/assets/site.css"></head>
+<body><div class="wrap">
+<header class="top"><a class="logo" href="/saltlabs/"><img src="/saltlabs/assets/saltlabs.svg" alt="SaltLabs"></a>
+<nav><a href="/saltlabs/#games">Games</a><a class="wide" href="/saltlabs/brickandbloom/">Brick &amp; Bloom</a><a class="wide" href="https://playmazle.com/">Mazle</a><a href="mailto:playmazlework@gmail.com">Contact</a></nav></header>
+<div class="card doc invite">
+<img class="invite-icon" src="/saltlabs/assets/brickandbloom-icon.png" alt="Brick &amp; Bloom app icon">
+<h1 id="t-title">You're invited to Brick &amp; Bloom!</h1>
+<p class="muted" id="t-lead">Your friend is building a town. Install the game and enter this invite code to get a welcome gift:</p>
+<p class="code" id="code">BB-······</p>
+<p><button class="btn" id="copy" type="button">Copy code</button></p>
+<div class="links" style="justify-content:center"><a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.saltlabs.brickandbloom">Google Play</a><a class="btn alt" id="ios" href="/saltlabs/brickandbloom/">App Store</a></div>
+<p class="muted small" id="t-how">On iPhone, or if the code is not picked up: open the game, tap the friends button on the map, then <b>Enter code</b>.</p>
+</div>
+<script>(function(){
+var tr=(navigator.language||'').toLowerCase().indexOf('tr')===0;
+var q=new URLSearchParams(location.search).get('c')||'';
+var m=q.toUpperCase().match(/^(?:BB-?)?([A-HJ-NP-Z2-9]{6})$/);
+var code=m?'BB-'+m[1]:'';
+var el=document.getElementById('code'); if(code) el.textContent=code;
+var play=document.getElementById('play');
+if(code) play.href='https://play.google.com/store/apps/details?id=com.saltlabs.brickandbloom&referrer='+encodeURIComponent('bbinv='+code);
+if(!false){var i=document.getElementById('ios'); i.textContent=tr?'App Store (yakında)':'App Store (coming soon)'; i.removeAttribute('href');}
+if(tr){document.getElementById('t-title').textContent="Brick & Bloom'a davetlisin!";
+document.getElementById('t-lead').textContent='Arkadaşın bir kasaba kuruyor. Oyunu yükle ve hoş geldin hediyesi için bu davet kodunu gir:';
+document.getElementById('copy').textContent='Kodu kopyala';
+document.getElementById('t-how').innerHTML="iPhone'da ya da kod otomatik gelmezse: oyunu aç, haritadaki arkadaşlar düğmesine dokun, sonra <b>Kod gir</b>.";}
+document.getElementById('copy').onclick=function(){if(!code)return;(navigator.clipboard?navigator.clipboard.writeText(code):Promise.reject()).then(function(){document.getElementById('copy').textContent=tr?'Kopyalandı!':'Copied!';},function(){});};
+if(code&&/android/i.test(navigator.userAgent)) setTimeout(function(){location.href=play.href;},1500);
+})();</script>
+<footer><span>© 2026 SaltLabs</span><a href="mailto:playmazlework@gmail.com">playmazlework@gmail.com</a></footer>
+</div></body></html>
