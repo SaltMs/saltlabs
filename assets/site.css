@@ -1,0 +1,28 @@
+@font-face{font-family:'Baloo';src:url('/assets/Baloo2-ExtraBold.ttf');font-weight:800}
+@font-face{font-family:'Baloo';src:url('/assets/Baloo2-SemiBold.ttf');font-weight:600}
+@font-face{font-family:'Paytone';src:url('/assets/PaytoneOne-Regular.ttf')}
+:root{--ink:#4a2f22;--soft:#7a5a48;--cream:#fff6e8;--card:#fffdf8;--line:#ecd9bf;--green:#5cb85c;--orange:#f08a3c}
+*{box-sizing:border-box}
+html{background:var(--cream)}
+body{margin:0;color:var(--ink);font:17px/1.6 'Baloo',system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:600}
+a{color:#2f7fc1}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
+.brand{font-family:'Paytone',sans-serif;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:.3px}
+.brand span{color:var(--orange)}
+nav a{margin-left:16px;color:var(--soft);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+h1{font-family:'Paytone',sans-serif;font-weight:400;font-size:36px;line-height:1.15;margin:.2em 0 .4em}
+h2{font-family:'Paytone',sans-serif;font-weight:400;font-size:21px;margin:1.6em 0 .4em}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px 24px;box-shadow:0 6px 0 var(--line)}
+.game{display:flex;gap:22px;align-items:center}
+.game img{width:120px;height:120px;border-radius:26px;box-shadow:0 5px 0 var(--line);flex:none}
+.muted{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--green);color:#fff;text-decoration:none;box-shadow:0 4px 0 #3f8f3f}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.lang{font-size:15px;margin:-6px 0 18px}
+.doc p{margin:.45em 0}
+.doc ul{margin:.3em 0 .6em;padding-left:1.2em}
+footer{margin-top:44px;font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:560px){.game{flex-direction:column;text-align:center}.links{justify-content:center}h1{font-size:30px}nav a{margin-left:10px}}
